@@ -48,7 +48,7 @@ namespace EserciziArray
 
             for (int i = 0; i < n; i++)
             {
-                if (i % 2 == 0)
+                if (i % 2 != 0)
                 {
                     Console.Write(numeri[i] + " ");
                 }
@@ -59,7 +59,7 @@ namespace EserciziArray
 
             for (int i = 0; i < n; i++)
             {
-                if (numeri[i] % 2 == 0)
+                if (numeri[i] % 2 != 0)
                 {
                     Console.Write(numeri[i] + " ");
                 }
@@ -108,7 +108,7 @@ namespace EserciziArray
             Console.WriteLine("Esercizio 6");
 
             int[] v1 = { 7, 8, 5, 9, 4, 2 };
-            int cMin = 0, cMax = 0;
+            int cMin = 0, cMax = 0; // conto i valori per determinar ela lunghezza dei due vettori
 
             Console.WriteLine("Dammi un valore per x");
             int x = Convert.ToInt32(Console.ReadLine());
@@ -131,6 +131,7 @@ namespace EserciziArray
 
             int[] v2 = new int [cMin];
             int[] v3 = new int [cMax];
+            //creo i vettori
 
             int iMax = 0, iMin = 0;
 
@@ -166,6 +167,14 @@ namespace EserciziArray
                 Console.WriteLine($"{v3[i]}");
 
             }
+
+            //Vettore unione
+
+            int[] v4 = {8 , 5, 7, 9, 1};
+            int[] v5 = {1, 5,  7, 3, 6};
+            int[] vU;
+
+
 
         }
     }
